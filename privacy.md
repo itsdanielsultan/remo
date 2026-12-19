@@ -2,27 +2,28 @@
 title: Remo Privacy Policy
 ---
 
-# Privacy Policy
+# Remo Privacy Policy
 
-_Last updated: November 22, 2026_
+Updated December 19, 2026
 
-Remo is an independent macOS remote for Roku devices. Remo has no accounts, advertising, or developer-operated analytics.
+This policy covers the current Remo player for Mac and iPhone. There is no Remo account, advertising, tracking or developer-operated analytics.
 
-## Local network and on-device processing
+## Your media
 
-Remo discovers Roku devices on your local network and communicates directly with the device you control. It sends remote commands, text you choose to type on your TV, and playback instructions. It reads device details, installed app names and icons, and playback status to display them on your Mac. In Headphones mode, audio streams from the Roku to your Mac over the local network for listening.
+Remo plays the files you choose and the included sample. The app keeps the current queue, playback positions, loop points and bookmarks in memory. When you quit the app, it discards that session. Appearance, skip length and other preferences are saved on your device.
 
-When available, Apple's on-device model interprets Tell Remo requests on your Mac. Actions that look up a title can then send search terms to the services described below.
+The system can display the current title and playback information in its media controls. When you use AirPlay, your device delivers playback to the receiver you select through Apple's system controls. Remo has no developer-operated server for your media.
 
-## Online title and video lookups
+## Pairing and local network access
 
-- **JustWatch** receives search text and the country or region code from your Mac's region settings so Remo can show title suggestions and find where a title streams. Remo can request suggestions while you type, before you submit a search. [JustWatch Privacy Policy](https://support.justwatch.com/article/privacy-policy)
-- **YouTube** receives search terms when you ask Remo to look up a YouTube video. [Google Privacy Policy](https://policies.google.com/privacy)
+Pairing is optional. Remo uses the local network to discover and establish an encrypted connection between a Mac and an iPhone. The paired phone receives queue titles and playback information, including positions, bookmarks and loop times. It can send playback commands. Remo does not send your media files or their full paths to the paired phone.
 
-These requests go directly from your Mac to the provider. Providers receive your IP address as part of the connection and handle requests under their own privacy policies. Remo does not operate a server that receives these searches or maintain a search-history database. Playback happens in the selected app on your Roku, where that service's own privacy policy applies.
+Pairing uses a single-use code that expires after three minutes. Closing the pairing screen cancels unused codes. If you use **Copy Code**, the code goes to the system clipboard. Keep it private. Select **Disconnect** to end a connection. The app does not store a list of trusted devices.
 
-## Storage, choices, and deletion
+The optional iPhone scanner uses the camera to read the code on your Mac. Remo does not save or upload camera images. You can paste a code instead. You can change Camera and Local Network permissions in your device's Privacy & Security settings.
 
-Remo stores saved Roku device details, preferences, app layouts and launch counts, shortcuts, and automations on your Mac until you clear Remo's local app data. You can use the remote without online lookups by leaving the Search or Tell Remo field empty. You can revoke local network access for Remo in macOS System Settings under **Privacy & Security → Local Network**.
+## Support and privacy requests
 
-If you email support, we receive your email address and the information you choose to include. We use it to respond and keep the correspondence as needed to handle your request. You can ask us to delete support correspondence by emailing [thedanielsultan@gmail.com](mailto:thedanielsultan@gmail.com). For privacy requests about data held by a lookup or streaming provider, contact that provider directly.
+If you email support, we receive your address and whatever you include. We use those details to answer your request and keep the correspondence as needed to handle it. You can ask us to delete support correspondence by contacting [thedanielsultan@gmail.com](mailto:thedanielsultan@gmail.com).
+
+[Remo support](index.html)
